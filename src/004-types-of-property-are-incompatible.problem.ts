@@ -1,3 +1,10 @@
+const createRoutes = (config: {
+  routes: {
+    path: string;
+    component: string;
+  }[];
+}) => {};
+
 const routingConfig = {
   routes: [
     {
@@ -6,7 +13,7 @@ const routingConfig = {
     },
     {
       path: "about",
-      component: 12,
+      component: "AboutComponent",
     },
     {
       path: "contact",
@@ -14,12 +21,5 @@ const routingConfig = {
     },
   ],
 };
-
-const createRoutes = (config: {
-  routes: {
-    path: string;
-    component: string;
-  }[];
-}) => {};
 
 createRoutes(routingConfig);
